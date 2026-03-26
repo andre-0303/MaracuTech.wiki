@@ -4,8 +4,8 @@ Bem-vindo à documentação do MaracuTech. Use os links abaixo para navegar pela
 
 - **Visão Geral** — [Overview](https://github.com/andre-0303/MaracuTech/wiki/MaracuTech-%E2%80%94-Vis%C3%A3o-Geral)
 - **Queries e Mutations (GraphQL)** — [GraphQL-Queries](https://github.com/andre-0303/MaracuTech/wiki/GraphQL-%E2%80%94-Queries-e-Mutations)
-- **Setup & Execução** — [Setup](Setup.md)
-- **Migrations** — [Migrations](Migrations.md)
+- **Setup & Execução** — [Setup](https://github.com/andre-0303/MaracuTech/wiki/Setup-&-Execução)
+- **Migrations** — [Migrations](https://github.com/andre-0303/MaracuTech/wiki/Migrations)
 - **Contribuição** — [Contributing](https://github.com/andre-0303/MaracuTech/wiki/Contribui%C3%A7%C3%A3o)
 
 Outros recursos:
