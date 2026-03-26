@@ -1,4 +1,4 @@
-# ## Breve resumo do projeto MaracuTech.
+## Breve resumo do projeto MaracuTech.
 
 Descrição
 - Sistema de gestão de plantações focado em produtores de maracujá.
