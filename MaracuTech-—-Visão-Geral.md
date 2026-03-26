@@ -12,5 +12,5 @@ Stack Tecnológico
 - Node.js, NestJS, TypeScript, GraphQL (Apollo), TypeORM, PostgreSQL (Neon compatível), pnpm.
 
 Onde começar
-- Leia [text](url) para configurar o ambiente.
+- Leia [Página de Setup](https://github.com/andre-0303/MaracuTech/wiki/Setup-&-Execução) para configurar o ambiente.
 - Consulte [text](url)` para exemplos de uso da API.
