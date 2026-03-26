@@ -10,7 +10,6 @@ Bem-vindo à documentação do MaracuTech. Use os links abaixo para navegar pela
 
 Outros recursos:
 
-- Documentação principal: [README](../README.md)
+- Documentação principal: [README](https://github.com/andre-0303/MaracuTech)
 - Código-fonte: repositório raiz
 
-Se quiser, posso também criar um índice automático no README apontando para esta página.
