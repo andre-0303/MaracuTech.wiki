@@ -6,7 +6,7 @@ Bem-vindo à documentação do MaracuTech. Use os links abaixo para navegar pela
 - **Queries e Mutations (GraphQL)** — [GraphQL-Queries](GraphQL-Queries.md)
 - **Setup & Execução** — [Setup](Setup.md)
 - **Migrations** — [Migrations](Migrations.md)
-- **Contribuição** — [Contributing](Contributing.md)
+- **Contribuição** — [Contributing](https://github.com/andre-0303/MaracuTech/wiki/Contribui%C3%A7%C3%A3o)
 
 Outros recursos:
 
