@@ -1,1 +1,16 @@
-Welcome to the MaracuTech wiki!
+# MaracuTech — Wiki Home
+
+Bem-vindo à documentação do MaracuTech. Use os links abaixo para navegar pelas seções principais da wiki.
+
+- **Visão Geral** — [Overview](Overview.md)
+- **Queries e Mutations (GraphQL)** — [GraphQL-Queries](GraphQL-Queries.md)
+- **Setup & Execução** — [Setup](Setup.md)
+- **Migrations** — [Migrations](Migrations.md)
+- **Contribuição** — [Contributing](Contributing.md)
+
+Outros recursos:
+
+- Documentação principal: [README](../README.md)
+- Código-fonte: repositório raiz
+
+Se quiser, posso também criar um índice automático no README apontando para esta página.
