@@ -1,4 +1,3 @@
-# Setup & Execução
 
 ## Requisitos
 - Node.js 18+
