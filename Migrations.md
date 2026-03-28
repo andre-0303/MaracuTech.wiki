@@ -1,4 +1,3 @@
-# Migrations
 
 O projeto usa TypeORM. Recomenda-se controlar alterações de schema via migrations.
 
