@@ -1,4 +1,3 @@
-# Contribuição
 
 Obrigado por querer contribuir! Siga estes passos:
 
