@@ -1,5 +1,3 @@
-# GraphQL — Queries e Mutations
-
 Observação: operações autenticadas exigem o header:
 
 ```
