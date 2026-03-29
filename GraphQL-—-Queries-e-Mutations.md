@@ -14,6 +14,18 @@ mutation Login($email: String!, $password: String!) {
 }
 ```
 
+**Resposta:**
+
+```json
+{
+  "data": {
+    "login": {
+      "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+    }
+  }
+}
+```
+
 2) Criar Cliente
 
 ```graphql
@@ -25,6 +37,32 @@ mutation CreateCliente($input: CreateClienteInput!) {
     telefone
     ativo
     createdAt
+  }
+}
+```
+#### Listar Clientes
+
+```graphql
+query ListClientes {
+  listClientes {
+    id
+    nome
+    email
+    telefone
+    ativo
+    createdAt
+  }
+}
+```
+
+#### Listar Clientes com Filtros (Futuro)
+
+```graphql
+query ListClientesFiltrados {
+  listClientes(nome: "João", ativo: true) {
+    id
+    nome
+    email
   }
 }
 ```
@@ -42,6 +80,26 @@ mutation CreateTalhao($input: CreateTalhaoInput!) {
     ativo
     createdAt
   }
+}
+```
+Variables:
+
+```json
+{
+  "input": {
+    "clienteId": "550e8400-e29b-41d4-a716-446655440000",
+    "nome": "Talhão A1",
+    "area": 2.5,
+    "localizacao": "Sítio Bela Vista"
+  }
+}
+```
+
+HTTP Header (Playground / Apollo):
+
+```json
+{
+  "Authorization": "Bearer <seu-token-aqui>"
 }
 ```
 
@@ -66,6 +124,14 @@ query ListTalhoes($clienteId: String!, $ativo: Boolean) {
   }
 }
 ```
+Variables:
+
+```json
+{
+  "clienteId": "550e8400-e29b-41d4-a716-446655440000",
+  "ativo": true
+}
+```
 
 5) Criar Plantio
 
@@ -79,6 +145,19 @@ mutation CreatePlantio($input: CreatePlantioInput!) {
   }
 }
 ```
+Variables:
+
+```json
+{
+  "input": {
+    "talhaoId": "ID_DO_TALHAO",
+    "clienteId": "ID_DO_CLIENTE",
+    "variedade": "Maracujá Roxo",
+    "dataPlantio": "2025-01-15",
+    "quantidadeMudas": 200
+  }
+}
+```
 
 6) Avançar fase do plantio
 
@@ -87,6 +166,18 @@ mutation AdvanceFasePlantio($input: AdvanceFasePlantioInput!) {
   advanceFasePlantio(input: $input) {
     id
     fase
+  }
+}
+```
+Variables:
+
+```json
+{
+  "input": {
+    "talhaoId": "ID_DO_CLIENTE",
+    "clienteId": "ID_DO_CLIENTE",
+    "plantioId": "ID_DO_PLANTIO",
+    "novaFase": "DESENVOLVIMENTO"
   }
 }
 ```
@@ -114,5 +205,11 @@ query ListColheitas($plantioId: String!) {
   }
 }
 ```
+Variables:
+
+```json
+{
+ { "plantioId": "ID_DO_PLANTIO" }
+}
 
 Observação: use variáveis e o playground para testar com `Authorization` quando necessário.
