@@ -26,6 +26,22 @@ mutation Login($email: String!, $password: String!) {
 }
 ```
 
+**Ver dados do produtor com seus clientes:**
+```
+query {
+  me {
+    id
+    nome
+    email
+    clientes {
+      id
+      nome
+      email
+    }
+  }
+}
+```
+
 2) Criar Cliente
 
 ```graphql
