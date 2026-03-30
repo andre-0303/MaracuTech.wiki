@@ -87,7 +87,7 @@ Variables:
 ```json
 {
   "input": {
-    "clienteId": "550e8400-e29b-41d4-a716-446655440000",
+    "clienteId": "ID_DO_CLIENTE",
     "nome": "Talhão A1",
     "area": 2.5,
     "localizacao": "Sítio Bela Vista"
@@ -128,7 +128,7 @@ Variables:
 
 ```json
 {
-  "clienteId": "550e8400-e29b-41d4-a716-446655440000",
+  "clienteId": "ID_DO_CLIENTE",
   "ativo": true
 }
 ```
